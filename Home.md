@@ -7,3 +7,5 @@ https://survivejs.com/webpack/loading/images/
 ## Webpack 
 
  Four Core Concepts: entry, output, loaders, and plugins.
+
+https://stackoverflow.com/questions/37671342/how-to-load-image-files-with-webpack-file-loader
